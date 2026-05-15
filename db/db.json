@@ -1,0 +1,143 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Ahmed Ali",
+      "email": "ahmed@example.com",
+      "password": "ahmed123"
+    },
+    {
+      "id": "2",
+      "name": "Sara Mohamed",
+      "email": "sara@example.com",
+      "password": "sara123"
+    },
+    {
+      "id": "3",
+      "name": "Youssef Hassan",
+      "email": "youssef@example.com",
+      "password": "youssef123"
+    },
+    {
+      "id": "4",
+      "name": "Mona Tarek",
+      "email": "mona@example.com",
+      "password": "mona123"
+    },
+    {
+      "name": "sara mohamed",
+      "email": "saraa@example.com",
+      "password": "123",
+      "id": "y5pDmwd6qLE"
+    },
+    {
+      "name": "yossef mohamed",
+      "email": "ym@gmail.com",
+      "password": "1234",
+      "id": "yk-dEUdxHUA"
+    },
+    {
+      "name": "youssef",
+      "email": "mmmm@mail.com",
+      "password": "123456",
+      "id": "CObxOcZHwvg"
+    },
+    {
+      "name": "mahmoud",
+      "email": "mm@mail.com",
+      "password": "12345678",
+      "id": "Xdnjztj9kwk"
+    },
+    {
+      "name": "mohamed",
+      "email": "ym5@gmail.com",
+      "password": "123",
+      "id": "FztSmbvbHCg"
+    },
+    {
+      "name": "youssef",
+      "email": "ymmm@gmail.com",
+      "password": "12345678",
+      "id": "PFrG7f2V_b8"
+    },
+    {
+      "name": "ali",
+      "email": "ali@gmail.com",
+      "password": "12345678",
+      "id": "QRoOqk6BZas"
+    }
+  ],
+  "posts": [
+    {
+      "id": "6",
+      "userId": "3",
+      "title": "JavaScript Tips",
+      "image": "https://picsum.photos/300/200?random=6",
+      "details": "Useful tips for JavaScript developers."
+    },
+    {
+      "id": "7",
+      "userId": "4",
+      "title": "Healthy Lifestyle",
+      "image": "https://picsum.photos/300/200?random=7",
+      "details": "Mona talks about fitness and healthy habits."
+    },
+    {
+      "id": "8",
+      "userId": "4",
+      "title": "Cooking Time",
+      "image": "https://picsum.photos/300/200?random=8",
+      "details": "Mona shares a delicious recipe idea."
+    },
+    {
+      "id": "9",
+      "userId": "1",
+      "title": "Frontend Journey",
+      "image": "https://picsum.photos/300/200?random=9",
+      "details": "Ahmed is sharing his journey learning frontend development."
+    },
+    {
+      "id": "10",
+      "userId": "2",
+      "title": "Morning Routine",
+      "image": "https://picsum.photos/300/200?random=10",
+      "details": "Sara talks about her productive morning routine."
+    },
+    {
+      "id": "12",
+      "userId": "4",
+      "title": "Weekend Vibes",
+      "image": "https://picsum.photos/300/200?random=12",
+      "details": "Mona enjoys her relaxing weekend and shares moments."
+    },
+    {
+      "userId": "Xdnjztj9kwk",
+      "title": "mmmm",
+      "image": "mmmmmmmmmmm",
+      "details": "mmmmmmmmm",
+      "id": "V9ehfREepW0"
+    },
+    {
+      "userId": "FztSmbvbHCg",
+      "title": "sdgfgs",
+      "image": "gdfffh",
+      "details": "fdgh",
+      "id": "afJpwhNx8hk"
+    },
+    {
+      "userId": "PFrG7f2V_b8",
+      "title": "ewfeff",
+      "image": "adggawg",
+      "details": "asgraeg",
+      "id": "yIuKt13TP0M"
+    },
+    {
+      "userId": "QRoOqk6BZas",
+      "title": "dsgvd",
+      "image": "adgaf",
+      "details": "youssefnn",
+      "id": "GfbzoJ4twNU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
